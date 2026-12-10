@@ -18,6 +18,8 @@
 
 ---
 
+Click to download：[发行版](https://github.com/36ddnn/html-offline-compilation/releases/tag/%E5%8F%91%E8%A1%8C%E7%89%88)
+
 ##  What is it
 
 A web IDE and an APK packer that both live inside your phone.
