@@ -17,7 +17,7 @@
 </div>
 
 ---
-点击下载：[发行版]([README.en.md](https://github.com/36ddnn/html-offline-compilation/releases/tag/%E5%8F%91%E8%A1%8C%E7%89%88))
+点击下载：[发行版](https://github.com/36ddnn/html-offline-compilation/releases/tag/%E5%8F%91%E8%A1%8C%E7%89%88)
 
 ##  这是什么
 
