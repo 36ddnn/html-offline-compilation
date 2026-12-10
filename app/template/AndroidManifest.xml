@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.wyhtml.runtime"
+    android:versionCode="1"
+    android:versionName="1.0.0">
+
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="29" />
+
+    <!-- 必选：网页应用联网 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- 可选权限：模板内一律 maxSdkVersion=0，发布时由用户勾选后再打开 -->
+    <uses-permission android:name="android.permission.CAMERA" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.VIBRATE" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.CALL_PHONE" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.SEND_SMS" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="0" />
+    <uses-permission android:name="android.permission.NFC" android:maxSdkVersion="0" />
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="true"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:hardwareAccelerated="true">
+
+        <activity
+            android:name="com.wyhtml.runtime.MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
+            android:theme="@style/RuntimeTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
