@@ -18,6 +18,8 @@
 
 ---
 
+点击下载：[正式发行版]([https://gitee.com/dingyiyun/html-offline-compilation/releases/tag/%E6%AD%A3%E5%BC%8F%E5%8F%91%E8%A1%8C%E7%89%88](https://github.com/36ddnn/html-offline-compilation/releases/tag/%E5%8F%91%E8%A1%8C%E7%89%88))
+
 ##  这是什么
 
 一个装在手机里的网页 IDE 加打包器。
